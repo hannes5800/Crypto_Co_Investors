@@ -1,0 +1,19 @@
+{
+  "generated_at_utc": "2025-10-26T16:44:18+00:00",
+  "api_base": "https://public-api.dropstab.com/api/v1",
+  "endpoints": {
+    "funding_rounds": "fundingRounds",
+    "investors_list": "investors",
+    "investors_details": "investors/{investorSlug}"
+  },
+  "files": {
+    "funding_rounds": "fundingRounds_all_20251026.json",
+    "investors_list": "investors_list_all_20251026.json",
+    "investors_details": "investors_details_all_20251026.json"
+  },
+  "counts": {
+    "funding_round_items": 12186,
+    "investors_list_items": 7721,
+    "investors_details_items": 7721
+  }
+}
