@@ -13,8 +13,8 @@ import requests
 API_BASE = "https://public-api.dropstab.com/api/v1"
 DT_API = Path("DropsTab_API_key.txt").read_text().splitlines()[0].strip()
 HEADERS = {"x-dropstab-api-key": DT_API, "accept": "*/*"}
-PAGE_SIZE = 100   # Used for both list endpoints
-SLEEP_SEC = 0.5   # Pause between calls
+PAGE_SIZE = 100    # Used for both list endpoints
+SLEEP_SEC = 0.75   # Pause between calls: limit depends on selected DropsTab plan
 
 # Set up paths and filenames
 DATA_DIR = Path("data")
